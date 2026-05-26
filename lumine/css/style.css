@@ -1,0 +1,317 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+header {
+    background: #e9e9e9;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+nav {
+    margin-top: 15px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+nav li {
+    margin: 0;
+}
+
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-size: 1.1rem;
+    padding: 8px 14px;
+    display: inline-block;
+    transition: transform 0.35s ease;
+}
+
+
+nav a:hover {
+    color: black;
+    text-decoration: none;
+    transform: scale(1.12);
+}
+
+
+main {
+    padding-top: 5rem;
+}
+
+section {
+    padding: 4rem 2rem;
+    margin-bottom: 50px;
+
+    text-align: center;
+}
+
+
+section:nth-child(odd) {
+    background-color: #f4f4f4;
+}
+
+section:nth-child(even) {
+    background-color: #fff;
+}
+
+.sobre-home{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.titulo-centralizado{
+    text-align: center;
+}
+
+.sobre-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 40px;
+    margin-bottom: 30px;
+}
+
+.texto{
+    flex: 1;
+}
+
+.imagem{
+    width: 400px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    object-fit: cover;
+    transition: .3s;
+}
+
+.imagem:hover{
+    transform: scale(1.05);
+}
+
+.invertido{
+    flex-direction: row-reverse;
+}
+
+.animated-section {
+    opacity: 0;
+    transform: translateY(50px);
+
+    transition: all 1s ease-out;
+}
+
+
+.animated-section.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+#topBtn{
+    display:none;
+}
+
+.produtos-container{
+    margin-top: 80px;
+}
+
+.copyright{
+    text-align:center;
+    margin:0;
+}
+
+#voltar-topo{
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 50px;
+    height: 50px;
+    border: none;
+    border-radius: 50%;
+    background: #111;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+#voltar-topo:hover{
+    transform: translateY(-3px);
+    opacity: 0.9;
+}
+
+.pagina-produto{
+    padding: 80px 8%;
+}
+
+
+.produto-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+
+.produto-imagem img{
+    width: 100%;
+    border-radius: 12px;
+    transition: .3s;
+    box-shadow: 0 8px 20px rgba(0,0,0,.08);
+}
+
+
+.produto-imagem img:hover{
+    transform: scale(1.02);
+}
+
+
+.categoria{
+    color: #999;
+    font-size: .9rem;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+
+.produto-info h1{
+    font-size: 2.3rem;
+    margin-bottom: 20px;
+}
+
+
+.produto-info h2{
+    font-size: 2rem;
+    color: #8b7355;
+    margin-bottom: 10px;
+}
+
+
+.parcelamento{
+    color: #666;
+    margin-bottom: 30px;
+}
+
+
+.detalhes{
+    margin-bottom: 30px;
+}
+
+
+.detalhes p{
+    margin-bottom: 8px;
+}
+
+
+.descricao{
+    margin-bottom: 30px;
+    color: #555;
+}
+
+
+.btn-comprar{
+    width: 100%;
+    padding: 18px;
+    border: none;
+    background: black;
+    color: white;
+    font-size: 1rem;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+
+.btn-comprar:hover{
+    opacity: .9;
+}
+
+
+.voltar{
+    display: inline-block;
+    margin-top: 25px;
+
+    color: black;
+    text-decoration: none;
+}
+
+.btn-primary{
+    background: #8B7355 !important;
+    border: none !important;
+
+    color: white !important;
+
+    border-radius: 6px;
+    padding: 10px 20px;
+
+    transition: .3s;
+}
+
+
+.btn-primary:hover{
+    background: #6f5b43 !important;
+
+    transform: translateY(-2px);
+}
+
+
+@media (max-width: 768px){
+
+    nav ul{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .hero-content{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .produtos-grid{
+        grid-template-columns: 1fr;
+    }
+
+    .sobre-container{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-content{
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .produto-detalhe{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .produto-detalhe img{
+        width: 100%;
+        max-width: 300px;
+    }
+}
